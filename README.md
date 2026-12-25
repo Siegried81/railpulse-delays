@@ -1,4 +1,4 @@
-# RailPulse Delays — what really explains a late SNCB departure?
+# RailPulse Delays: what really explains a late SNCB departure?
 
 The RailPulse dashboards *describe* delays ("Bruxelles-Central: 53% on time").
 This study asks the statistical question behind them: **which factors known in
@@ -7,7 +7,7 @@ much, and can that risk be predicted?**
 
 Data: SNCB GTFS-Realtime liveboards polled every 15 minutes by the
 [RailPulse Azure pipeline](https://github.com/Siegried81/railpulse-challenge-azure),
-27 July – 7 August 2026, exported to `railpulse-genai/data/`.
+27 July to 7 August 2026, exported to `railpulse-genai/data/`.
 
 ## The unit of analysis, measured
 
@@ -38,7 +38,7 @@ Two traps decide every number downstream, and both are tested in
   than the naive ones (median over terms).
 - **Two sensitivity analyses:** a fixed effect per day (absorbs weather and
   incidents), and only stops whose delay was observed after departure.
-- **Temporal hold-out:** fit on 27 Jul – 3 Aug, score on 4 – 7 Aug.
+- **Temporal hold-out:** fit on 27 Jul to 3 Aug, score on 4 to 7 Aug.
 - **Gradient boosting on the same variables** as a yardstick for the readable
   model.
 
